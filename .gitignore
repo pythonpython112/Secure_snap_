@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+venv/
+.venv/
+env/
+.env
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDEs
+.vscode/
+.idea/
+
+# Build outputs
+dist/
+build/
+staticfiles/
+
+# Database
+*.sqlite3
+
+# OS files
+.DS_Store
+Thumbs.db
