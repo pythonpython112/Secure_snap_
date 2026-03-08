@@ -1,0 +1,13 @@
+Attempting to send test email...
+From: securesnapw@gmail.com
+To: securesnapw@gmail.com
+Host: smtp.gmail.com:587
+User: securesnapw@gmail.com
+Use TLS: True
+
+
+##################################################
+FAILURE: Could not send email. Error: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-824418b7cc3sm6435916b3a.51 - gsmtp')
+##################################################
+
+

@@ -1,0 +1,16 @@
+django
+djangorestframework
+django-cors-headers
+djangorestframework-simplejwt
+channels
+channels-redis
+psycopg2-binary
+python-dotenv
+pillow
+django-filter==24.3
+drf-spectacular
+django-extensions
+whitenoise
+stripe==11.3.0
+razorpay==2.0.0
+dj-database-url

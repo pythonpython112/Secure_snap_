@@ -1,0 +1,18 @@
+======================================================================
+GMAIL SMTP TEST
+======================================================================
+Host: smtp.gmail.com:587
+User: securespacew@gmail.com
+Password: hvzv****sxnt
+======================================================================
+
+[1/4] Connected to Gmail
+[2/4] TLS encryption started
+[3/4] Login successful!
+[4/4] Email sent!
+
+======================================================================
+✅ SUCCESS! Email sent successfully!
+======================================================================
+
+Check your inbox: securespacew@gmail.com

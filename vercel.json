@@ -1,0 +1,54 @@
+{
+    "version": 2,
+    "builds": [
+        {
+            "src": "frontend/package.json",
+            "use": "@vercel/static-build",
+            "config": {
+                "distDir": "dist"
+            }
+        },
+        {
+            "src": "backend/vercel_app.py",
+            "use": "@vercel/python",
+            "config": {
+                "maxLambdaSize": "15mb",
+                "runtime": "python3.12"
+            }
+        }
+    ],
+    "routes": [
+        {
+            "src": "/api/(.*)",
+            "dest": "backend/vercel_app.py"
+        },
+        {
+            "src": "/admin/(.*)",
+            "dest": "backend/vercel_app.py"
+        },
+        {
+            "src": "/static/admin/(.*)",
+            "dest": "backend/staticfiles/admin/$1"
+        },
+        {
+            "src": "/static/rest_framework/(.*)",
+            "dest": "backend/staticfiles/rest_framework/$1"
+        },
+        {
+            "src": "/media/(.*)",
+            "dest": "backend/media/$1"
+        },
+        {
+            "src": "/(.*)",
+            "dest": "/frontend/$1",
+            "check": true
+        },
+        {
+            "handle": "filesystem"
+        },
+        {
+            "src": "/(.*)",
+            "dest": "/frontend/index.html"
+        }
+    ]
+}
